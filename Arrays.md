@@ -1,3 +1,3 @@
-1. Given an array nums, move all 0's to the end in-place in 0(n) time.
-1. Given an array of integers, find if the array contains any duplicates. 
-1. Given a list of gas station, fuel they have and cost to come, find a positive tour of all stations.
+1. Given an array nums, move all 0's to the end in-place in 0(n) time. [[link](https://github.com/Akkarinn/interview-problem/tree/master/src/array/move_zeroes)]
+1. Given an array of integers, find if the array contains any duplicates. [[link](https://github.com/Akkarinn/interview-problem/tree/master/src/array/contains_duplicate)]
+1. Given a list of gas station, fuel they have and cost to come, find a positive tour of all stations. [[link](https://github.com/Akkarinn/interview-problem/tree/master/src/array/gas_station)]
